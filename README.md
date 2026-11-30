@@ -4,27 +4,27 @@ Tracking departures from Tallinn Airport. Data and graphs are updated daily.
 
 ## Flights in the terminal
 
-| Hour | 29 Nov | Flights | | 30 Nov | Flights |
+| Hour | 30 Nov | Flights | | 1 Dec | Flights |
 | --- | --- | ---: | --- | --- | ---: |
-| 04:00 | 29 Nov | 6 | | 30 Nov | 7 |
-| 05:00 | 29 Nov | 8 | | 30 Nov | 11 |
-| 06:00 | 29 Nov | 7 | | 30 Nov | 9 |
-| 07:00 | 29 Nov | 6 | | 30 Nov | 8 |
-| 08:00 | 29 Nov | 6 | | 30 Nov | 7 |
-| 09:00 | 29 Nov | 8 | | 30 Nov | 9 |
-| 10:00 | 29 Nov | 7 | | 30 Nov | 10 |
-| 11:00 | 29 Nov | 8 | | 30 Nov | 9 |
-| 12:00 | 29 Nov | 7 | | 30 Nov | 9 |
-| 13:00 | 29 Nov | 9 | | 30 Nov | 7 |
-| 14:00 | 29 Nov | 8 | | 30 Nov | 6 |
-| 15:00 | 29 Nov | 10 | | 30 Nov | 7 |
-| 16:00 | 29 Nov | 12 | | 30 Nov | 9 |
-| 17:00 | 29 Nov | 8 | | 30 Nov | 8 |
-| 18:00 | 29 Nov | 6 | | 30 Nov | 6 |
-| 19:00 | 29 Nov | 5 | | 30 Nov | 2 |
-| 20:00 | 29 Nov | 7 | | 30 Nov | 2 |
-| 21:00 | 29 Nov | 5 | | 30 Nov | 2 |
-| 22:00 | 29 Nov | 2 | | 30 Nov | 1 |
+| 04:00 | 30 Nov | 7 | | 1 Dec | — |
+| 05:00 | 30 Nov | 11 | | 1 Dec | — |
+| 06:00 | 30 Nov | 9 | | 1 Dec | — |
+| 07:00 | 30 Nov | 8 | | 1 Dec | — |
+| 08:00 | 30 Nov | 7 | | 1 Dec | — |
+| 09:00 | 30 Nov | 9 | | 1 Dec | — |
+| 10:00 | 30 Nov | 10 | | 1 Dec | — |
+| 11:00 | 30 Nov | 9 | | 1 Dec | — |
+| 12:00 | 30 Nov | 9 | | 1 Dec | — |
+| 13:00 | 30 Nov | 7 | | 1 Dec | — |
+| 14:00 | 30 Nov | 6 | | 1 Dec | — |
+| 15:00 | 30 Nov | 7 | | 1 Dec | — |
+| 16:00 | 30 Nov | 9 | | 1 Dec | — |
+| 17:00 | 30 Nov | 8 | | 1 Dec | — |
+| 18:00 | 30 Nov | 6 | | 1 Dec | — |
+| 19:00 | 30 Nov | 2 | | 1 Dec | — |
+| 20:00 | 30 Nov | 2 | | 1 Dec | — |
+| 21:00 | 30 Nov | 2 | | 1 Dec | — |
+| 22:00 | 30 Nov | 1 | | 1 Dec | — |
 
 Each flight is counted in the two hours before it leaves.
 
