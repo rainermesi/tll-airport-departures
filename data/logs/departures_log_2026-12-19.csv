@@ -2,27 +2,27 @@ flight_number,flight_title,service_provider_name,scheduled_time,first_seen_time,
 U5 8901,Hurghada,SkyUp MT,01:35,01:55,01:55,02:00,2026-12-19,departed|delayed,today
 0S 8731,Hurghada,Sky Vision Airlines,01:35,01:35,N/A,N/A,2026-12-19,cancelled|delayed,today
 QU 7221,Hurghada,Skyline Express Airline,03:55,03:55,N/A,N/A,2026-12-19,N/A,tomorrow
-BT 362,Riia,Air Baltic Corporation,05:40,05:40,N/A,N/A,2026-12-19,N/A,tomorrow
-AY 1036,Helsingi,Finnair,05:50,05:50,N/A,N/A,2026-12-19,N/A,tomorrow
-LX 1317,Zürich,Swiss,05:50,05:50,N/A,N/A,2026-12-19,N/A,tomorrow
-SK 1791,Kopenhaagen,Scandinavian Airlines System (SAS),06:20,06:20,N/A,N/A,2026-12-19,N/A,tomorrow
-LH 885,Frankfurt,Deutsche Lufthansa,06:35,06:35,N/A,N/A,2026-12-19,N/A,tomorrow
-SK 1771,Stockholm (Arlanda),Scandinavian Airlines System (SAS),07:10,07:10,N/A,N/A,2026-12-19,N/A,tomorrow
+BT 362,Riia,Air Baltic Corporation,05:40,05:40,N/A,05:51,2026-12-19,departed|delayed,today
+AY 1036,Helsingi,Finnair,05:50,05:50,N/A,05:58,2026-12-19,departed|delayed,today
+LX 1317,Zürich,Swiss,05:50,05:50,N/A,06:06,2026-12-19,departed|delayed,today
+SK 1791,Kopenhaagen,Scandinavian Airlines System (SAS),06:20,06:20,N/A,06:27,2026-12-19,departed|delayed,today
+LH 885,Frankfurt,Deutsche Lufthansa,06:35,06:35,N/A,06:44,2026-12-19,departed|delayed,today
+SK 1771,Stockholm (Arlanda),Scandinavian Airlines System (SAS),07:10,07:10,N/A,06:58,2026-12-19,departed|early,today
 BT 831,Viin,Air Baltic Corporation,07:15,07:15,N/A,N/A,2026-12-19,N/A,tomorrow
-BT 857,Amsterdam,Air Baltic Corporation,07:25,07:25,N/A,N/A,2026-12-19,N/A,tomorrow
-OJ 223,Kärdla,Nyxair,07:30,07:30,N/A,N/A,2026-12-19,N/A,tomorrow
-OJ 201,Kuressaare,Nyxair,07:40,07:40,N/A,N/A,2026-12-19,N/A,tomorrow
+BT 857,Amsterdam,Air Baltic Corporation,07:25,07:25,N/A,07:42,2026-12-19,departed|delayed,today
+OJ 223,Kärdla,Nyxair,07:30,07:30,N/A,09:13,2026-12-19,departed|early,today
+OJ 201,Kuressaare,Nyxair,07:40,07:40,N/A,10:10,2026-12-19,departed|delayed,today
 BT 881,Tenerife (South),Air Baltic Corporation,07:45,07:45,N/A,N/A,2026-12-19,N/A,tomorrow
-AY 1012,Helsingi,Finnair,08:05,08:05,N/A,08:40,2026-12-19,departed|delayed,today
+AY 1012,Helsingi,Finnair,08:05,08:05,N/A,08:36,2026-12-19,departed|delayed,today
 W6 1968,Vilnius,Wizz Air Hungary,08:10,08:10,N/A,N/A,2026-12-19,N/A,tomorrow
-LO 790,Varssavi,LOT - Polish Airlines,08:35,08:35,N/A,N/A,2026-12-19,N/A,tomorrow
-BT 312,Riia,Air Baltic Corporation,09:10,09:10,N/A,N/A,2026-12-19,N/A,tomorrow
+LO 790,Varssavi,LOT - Polish Airlines,08:35,08:35,N/A,08:54,2026-12-19,departed|delayed,today
+BT 312,Riia,Air Baltic Corporation,09:10,09:10,N/A,09:15,2026-12-19,departed|delayed,today
 W6 1726,Gdańsk,Wizz Air Hungary,09:30,09:30,N/A,N/A,2026-12-19,N/A,tomorrow
-W6 1366,Varssavi,Wizz Air Hungary,09:45,09:45,N/A,N/A,2026-12-19,N/A,tomorrow
-AY 1014,Helsingi,Finnair,10:05,10:05,N/A,10:33,2026-12-19,departed|delayed,today
-SK 1787,Kopenhaagen,Scandinavian Airlines System (SAS),11:10,11:10,N/A,N/A,2026-12-19,N/A,tomorrow
+W6 1366,Varssavi,Wizz Air Hungary,09:45,09:45,N/A,09:42,2026-12-19,departed|early,today
+AY 1014,Helsingi,Finnair,10:05,10:05,N/A,10:24,2026-12-19,departed|delayed,today
+SK 1787,Kopenhaagen,Scandinavian Airlines System (SAS),11:10,11:10,N/A,N/A,2026-12-19,boarding|delayed,today
 W4 6134,Rooma (Fiumicino),Wizz Air Malta,11:20,11:20,N/A,N/A,2026-12-19,N/A,tomorrow
-AY 1020,Helsingi,Finnair,11:55,11:55,N/A,N/A,2026-12-19,N/A,tomorrow
+AY 1020,Helsingi,Finnair,11:55,11:55,N/A,N/A,2026-12-19,N/A,today
 TK 1422,Istanbul,Turkish Airlines,12:00,12:00,N/A,N/A,2026-12-19,N/A,tomorrow
 LS 1306,Birmingham,Jet2.com,12:20,12:20,N/A,N/A,2026-12-19,N/A,tomorrow
 LS 4502,Leeds Bradford,Jet2.com,12:50,12:50,N/A,19:02,2026-12-19,departed|delayed,today
@@ -51,18 +51,18 @@ BT 318,Riia,Air Baltic Corporation,21:35,21:35,N/A,22:02,2026-12-19,departed|del
 AY 1032,Helsingi,Finnair,22:40,22:40,N/A,22:34,2026-12-19,departed|early,today
 FR 2236,London (Stansted),Ryanair,23:00,23:00,N/A,23:23,2026-12-19,departed|delayed,today
 U5 25P,Chisinau,SkyUp MT,01:40,01:40,N/A,N/A,2026-12-19,N/A,tomorrow
-QU 7231,Sharm El Sheikh,Skyline Express Airline,03:55,03:55,N/A,N/A,2026-12-19,N/A,tomorrow
+QU 7231,Sharm El Sheikh,Skyline Express Airline,03:55,03:55,N/A,04:14,2026-12-19,departed|delayed,today
 0S 2546,Sharm El Sheikh,Sky Vision Airlines,04:00,04:00,N/A,N/A,2026-12-19,N/A,tomorrow
-U5 7103,Sharm El Sheikh,SkyUp MT,04:00,04:00,N/A,N/A,2026-12-19,cancelled|delayed,tomorrow
-HN 3481,Hurghada,Heston Airlines,04:40,04:40,N/A,N/A,2026-12-19,N/A,tomorrow
-LO 792,Varssavi,LOT - Polish Airlines,05:40,05:40,N/A,N/A,2026-12-19,N/A,tomorrow
-BT 823,München,Air Baltic Corporation,07:00,07:00,N/A,N/A,2026-12-19,N/A,tomorrow
-FR 4611,Stockholm (Arlanda),Ryanair,08:30,08:30,N/A,N/A,2026-12-19,N/A,tomorrow
-W6 2424,Budapest,Wizz Air Hungary,10:15,10:15,N/A,N/A,2026-12-19,N/A,tomorrow
-FR 8903,Milano (Malpensa),Ryanair,11:40,11:40,N/A,N/A,2026-12-19,N/A,tomorrow
-FR 5694,Dublin,Ryanair,13:00,13:00,N/A,N/A,2026-12-19,N/A,tomorrow
-PC 5962,Antalya,Pegasus Airlines,13:25,13:25,N/A,N/A,2026-12-19,N/A,tomorrow
-BT 879,Malaga,Air Baltic Corporation,14:25,14:25,N/A,N/A,2026-12-19,N/A,tomorrow
-XQ 499,Antalya,SunExpress - Günes Ekspres Havacilik,14:45,14:45,N/A,N/A,2026-12-19,N/A,tomorrow
-W6 2046,Kraków,Wizz Air Hungary,16:10,16:10,N/A,N/A,2026-12-19,N/A,tomorrow
-TK 1424,Istanbul,Turkish Airlines,19:05,19:05,N/A,N/A,2026-12-19,N/A,tomorrow
+U5 7103,Sharm El Sheikh,SkyUp MT,04:00,04:00,16:15,N/A,2026-12-19,estimated|early,today
+HN 3481,Hurghada,Heston Airlines,04:40,04:40,N/A,05:14,2026-12-19,departed|delayed,today
+LO 792,Varssavi,LOT - Polish Airlines,05:40,05:40,N/A,06:09,2026-12-19,departed|delayed,today
+BT 823,München,Air Baltic Corporation,07:00,07:00,N/A,07:04,2026-12-19,departed|delayed,today
+FR 4611,Stockholm (Arlanda),Ryanair,08:30,08:30,N/A,08:29,2026-12-19,departed|early,today
+W6 2424,Budapest,Wizz Air Hungary,10:15,10:15,N/A,10:07,2026-12-19,departed|early,today
+FR 8903,Milano (Malpensa),Ryanair,11:40,11:40,N/A,N/A,2026-12-19,N/A,today
+FR 5694,Dublin,Ryanair,13:00,13:00,N/A,N/A,2026-12-19,N/A,today
+PC 5962,Antalya,Pegasus Airlines,13:25,13:25,N/A,N/A,2026-12-19,N/A,today
+BT 879,Malaga,Air Baltic Corporation,14:25,14:25,N/A,N/A,2026-12-19,N/A,today
+XQ 499,Antalya,SunExpress - Günes Ekspres Havacilik,14:45,14:45,N/A,N/A,2026-12-19,N/A,today
+W6 2046,Kraków,Wizz Air Hungary,16:10,16:10,N/A,N/A,2026-12-19,N/A,today
+TK 1424,Istanbul,Turkish Airlines,19:05,19:05,N/A,N/A,2026-12-19,N/A,today
