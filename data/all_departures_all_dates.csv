@@ -21982,6 +21982,39 @@ W6 1366,Varssavi,Wizz Air Hungary,22:20,,2026-09-18,,,,
 FR 5694,Dublin,Ryanair,22:20,,2026-09-18,,,,
 AY 1032,Helsingi,Finnair,23:15,,2026-09-18,,,,
 BT 843,Tirana,Air Baltic Corporation,23:35,,2026-09-18,,,,
+BT 362,Riia,Air Baltic Corporation,05:40,,2026-12-26,05:40,,,tomorrow
+LX 1317,Zürich,Swiss,05:50,,2026-12-26,05:50,,,tomorrow
+BT 831,Viin,Air Baltic Corporation,07:15,,2026-12-26,07:15,,,tomorrow
+BT 857,Amsterdam,Air Baltic Corporation,07:25,,2026-12-26,07:25,,,tomorrow
+OJ 223,Kärdla,Nyxair,07:30,,2026-12-26,07:30,,,tomorrow
+OJ 201,Kuressaare,Nyxair,07:40,,2026-12-26,07:40,,,tomorrow
+BT 881,Tenerife (South),Air Baltic Corporation,07:45,,2026-12-26,07:45,,,tomorrow
+AY 1012,Helsingi,Finnair,08:05,,2026-12-26,08:05,,,tomorrow
+W6 1968,Vilnius,Wizz Air Hungary,08:10,,2026-12-26,08:10,,,tomorrow
+LO 790,Varssavi,LOT - Polish Airlines,08:35,,2026-12-26,08:35,,,tomorrow
+BT 312,Riia,Air Baltic Corporation,09:10,,2026-12-26,09:10,,,tomorrow
+W6 1726,Gdańsk,Wizz Air Hungary,09:30,,2026-12-26,09:30,,,tomorrow
+W6 1366,Varssavi,Wizz Air Hungary,09:45,,2026-12-26,09:45,,,tomorrow
+AY 1014,Helsingi,Finnair,10:05,,2026-12-26,10:05,,,tomorrow
+W4 6134,Rooma (Fiumicino),Wizz Air Malta,11:20,,2026-12-26,11:20,,,tomorrow
+AY 1020,Helsingi,Finnair,11:55,,2026-12-26,11:55,,,tomorrow
+TK 1422,Istanbul,Turkish Airlines,12:00,,2026-12-26,12:00,,,tomorrow
+LH 881,Frankfurt,Deutsche Lufthansa,13:45,,2026-12-26,13:45,,,tomorrow
+BT 859,Amsterdam,Air Baltic Corporation,14:00,,2026-12-26,14:00,,,tomorrow
+LO 786,Varssavi,LOT - Polish Airlines,14:05,,2026-12-26,14:05,,,tomorrow
+SK 1745,Stockholm (Arlanda),Scandinavian Airlines System (SAS),14:35,,2026-12-26,14:35,,,tomorrow
+AY 1022,Helsingi,Finnair,14:35,,2026-12-26,14:35,,,tomorrow
+BT 316,Riia,Air Baltic Corporation,15:15,,2026-12-26,15:15,,,tomorrow
+EW 9739,Düsseldorf,Eurowings,15:50,,2026-12-26,15:50,,,tomorrow
+SK 1789,Kopenhaagen,Scandinavian Airlines System (SAS),15:55,,2026-12-26,15:55,,,tomorrow
+OJ 225,Kärdla,Nyxair,17:00,,2026-12-26,17:00,,,tomorrow
+BT 863,Pariis (Charles De Gaulle),Air Baltic Corporation,17:10,,2026-12-26,17:10,,,tomorrow
+AY 1026,Helsingi,Finnair,17:20,,2026-12-26,17:20,,,tomorrow
+LH 883,Frankfurt,Deutsche Lufthansa,17:55,,2026-12-26,17:55,,,tomorrow
+LO 788,Varssavi,LOT - Polish Airlines,18:25,,2026-12-26,18:25,,,tomorrow
+OJ 207,Kuressaare,Nyxair,18:30,,2026-12-26,18:30,,,tomorrow
+AY 7052,Helsingi,Finnair,22:10,,2026-12-26,22:10,,,tomorrow
+AY 1032,Helsingi,Finnair,22:40,,2026-12-26,22:40,,,tomorrow
 XQ 497,Antalya,SunExpress - Günes Ekspres Havacilik,03:25,,2025-11-07,,,,
 LO 792,Varssavi,LOT - Polish Airlines,05:40,,2025-11-07,,,,
 BT 362,Riia,Air Baltic Corporation,05:40,,2025-11-07,,,,
@@ -38118,7 +38151,7 @@ BT 318,Riia,Air Baltic Corporation,21:40,,2026-04-04,,,,
 FR 2733,Berliin,Ryanair,22:00,,2026-04-04,,,,
 AY 1032,Helsingi,Finnair,23:15,,2026-04-04,,,,
 FR 4611,Stockholm (Arlanda),Ryanair,23:55,,2026-04-04,,,,
-HN 3453,Sharm El Sheikh,Heston Airlines,05:20,,2026-12-25,05:20,,,tomorrow
+HN 3453,Sharm El Sheikh,Heston Airlines,05:20,05:54,2026-12-25,05:20,,departed|delayed,today
 BT 362,Riia,Air Baltic Corporation,05:40,,2026-12-25,05:40,,,tomorrow
 LO 792,Varssavi,LOT - Polish Airlines,05:40,,2026-12-25,05:40,,,tomorrow
 AY 1036,Helsingi,Finnair,05:50,,2026-12-25,05:50,,,tomorrow
@@ -38135,24 +38168,24 @@ W6 1366,Varssavi,Wizz Air Hungary,09:45,,2026-12-25,09:45,,,tomorrow
 AY 1014,Helsingi,Finnair,10:05,,2026-12-25,10:05,,,tomorrow
 SK 1787,Kopenhaagen,Scandinavian Airlines System (SAS),11:10,,2026-12-25,11:10,,,tomorrow
 AY 1020,Helsingi,Finnair,11:55,,2026-12-25,11:55,,,tomorrow
-W6 1968,Vilnius,Wizz Air Hungary,13:40,,2026-12-25,13:40,,,tomorrow
-FR 2224,London (Stansted),Ryanair,14:05,,2026-12-25,14:05,,,tomorrow
-LO 786,Varssavi,LOT - Polish Airlines,14:05,,2026-12-25,14:05,,,tomorrow
-AY 1022,Helsingi,Finnair,14:35,,2026-12-25,14:35,,,tomorrow
-XQ 499,Antalya,SunExpress - Günes Ekspres Havacilik,14:45,,2026-12-25,14:45,,,tomorrow
-BT 316,Riia,Air Baltic Corporation,15:15,,2026-12-25,15:15,,,tomorrow
-SK 1789,Kopenhaagen,Scandinavian Airlines System (SAS),15:55,,2026-12-25,15:55,,,tomorrow
-W6 2046,Kraków,Wizz Air Hungary,16:10,,2026-12-25,16:10,,,tomorrow
-OJ 225,Kärdla,Nyxair,17:00,,2026-12-25,17:00,,,tomorrow
-BT 853,Brüssel,Air Baltic Corporation,17:30,,2026-12-25,17:30,,,tomorrow
-AY 1026,Helsingi,Finnair,17:40,,2026-12-25,17:40,,,tomorrow
-LH 883,Frankfurt,Deutsche Lufthansa,17:55,,2026-12-25,17:55,,,tomorrow
-LO 788,Varssavi,LOT - Polish Airlines,18:25,,2026-12-25,18:25,,,tomorrow
-OJ 207,Kuressaare,Nyxair,18:30,,2026-12-25,18:30,,,tomorrow
-BT 318,Riia,Air Baltic Corporation,18:35,,2026-12-25,18:35,,,tomorrow
-TK 1424,Istanbul,Turkish Airlines,19:05,,2026-12-25,19:05,,,tomorrow
-W6 2424,Budapest,Wizz Air Hungary,21:30,,2026-12-25,21:30,,,tomorrow
-W4 6768,Veneetsia,Wizz Air Malta,23:20,,2026-12-25,23:20,,,tomorrow
+W6 1968,Vilnius,Wizz Air Hungary,13:40,13:33,2026-12-25,13:40,,departed|early,today
+FR 2224,London (Stansted),Ryanair,14:05,14:28,2026-12-25,14:05,,departed|delayed,today
+LO 786,Varssavi,LOT - Polish Airlines,14:05,14:04,2026-12-25,14:05,,departed|early,today
+AY 1022,Helsingi,Finnair,14:35,14:47,2026-12-25,14:35,,departed|delayed,today
+XQ 499,Antalya,SunExpress - Günes Ekspres Havacilik,14:45,14:57,2026-12-25,14:45,,departed|delayed,today
+BT 316,Riia,Air Baltic Corporation,15:15,15:23,2026-12-25,15:15,,departed|delayed,today
+SK 1789,Kopenhaagen,Scandinavian Airlines System (SAS),15:55,16:04,2026-12-25,15:55,,departed|delayed,today
+W6 2046,Kraków,Wizz Air Hungary,16:10,16:24,2026-12-25,16:10,,departed|delayed,today
+OJ 225,Kärdla,Nyxair,17:00,17:01,2026-12-25,17:00,,departed|delayed,today
+BT 853,Brüssel,Air Baltic Corporation,17:30,17:34,2026-12-25,17:30,,departed|delayed,today
+AY 1026,Helsingi,Finnair,17:40,18:46,2026-12-25,17:40,,departed|delayed,today
+LH 883,Frankfurt,Deutsche Lufthansa,17:55,18:09,2026-12-25,17:55,,departed|delayed,today
+LO 788,Varssavi,LOT - Polish Airlines,18:25,18:49,2026-12-25,18:25,,departed|delayed,today
+OJ 207,Kuressaare,Nyxair,18:30,18:38,2026-12-25,18:30,,departed|delayed,today
+BT 318,Riia,Air Baltic Corporation,18:35,18:39,2026-12-25,18:35,,departed|delayed,today
+TK 1424,Istanbul,Turkish Airlines,19:05,19:22,2026-12-25,19:05,,departed|delayed,today
+W6 2424,Budapest,Wizz Air Hungary,21:30,21:32,2026-12-25,21:30,,departed|delayed,today
+W4 6768,Veneetsia,Wizz Air Malta,23:20,23:38,2026-12-25,23:20,,departed|delayed,today
 SK 1771,Stockholm (Arlanda),Scandinavian Airlines System (SAS),,,2026-10-12,,,,
 BT 902,Vilnius,Air Baltic Corporation,,,2026-10-12,,,,
 BT 851,Brüssel,Air Baltic Corporation,,,2026-10-12,,,,
