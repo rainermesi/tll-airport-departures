@@ -134,8 +134,8 @@ Praha                             155   0.2/day    1.2/wk     5.3/mo    64.1/yr 
 Nice                              154   0.2/day    1.2/wk     5.3/mo    63.7/yr  █
 Tenerife                          144   0.2/day    1.1/wk     5.0/mo    59.6/yr  █
 Gdansk                            139   0.2/day    1.1/wk     4.8/mo    57.5/yr  █
-Rhodos                            119   0.1/day    0.9/wk     4.1/mo    49.2/yr  █
 Tirana                            119   0.1/day    0.9/wk     4.1/mo    49.2/yr  █
+Rhodos                            119   0.1/day    0.9/wk     4.1/mo    49.2/yr  █
 Tivat                             115   0.1/day    0.9/wk     4.0/mo    47.6/yr  █
 Billund                           114   0.1/day    0.9/wk     3.9/mo    47.2/yr  █
 Veneetsia                         107   0.1/day    0.8/wk     3.7/mo    44.3/yr  █
@@ -145,16 +145,16 @@ Malta                              78   0.1/day    0.6/wk     2.7/mo    32.3/yr 
 Veneetsia-Treviso                  67   0.1/day    0.5/wk     2.3/mo    27.7/yr  █
 Paphos                             66   0.1/day    0.5/wk     2.3/mo    27.3/yr  █
 Palma De Mallorca                  65   0.1/day    0.5/wk     2.2/mo    26.9/yr  █
-Dusseldorf                         60   0.1/day    0.5/wk     2.1/mo    24.8/yr  █
 Gran Canaria                       60   0.1/day    0.5/wk     2.1/mo    24.8/yr  █
+Dusseldorf                         60   0.1/day    0.5/wk     2.1/mo    24.8/yr  █
 Hamburg                            47   0.1/day    0.4/wk     1.6/mo    19.4/yr  █
 Funchal                            39   0.0/day    0.3/wk     1.3/mo    16.1/yr  █
 Tampere                            38   0.0/day    0.3/wk     1.3/mo    15.7/yr  █
 Enfidha                            35   0.0/day    0.3/wk     1.2/mo    14.5/yr  █
 Salzburg                           28   0.0/day    0.2/wk     1.0/mo    11.6/yr  █
 Genf                               28   0.0/day    0.2/wk     1.0/mo    11.6/yr  █
-Kittila                            21   0.0/day    0.2/wk     0.7/mo     8.7/yr  █
 Dubrovnik                          21   0.0/day    0.2/wk     0.7/mo     8.7/yr  █
+Kittila                            21   0.0/day    0.2/wk     0.7/mo     8.7/yr  █
 Manchester                         20   0.0/day    0.2/wk     0.7/mo     8.3/yr  █
 Reykjavik                          20   0.0/day    0.2/wk     0.7/mo     8.3/yr  █
 Edinburgh                          18   0.0/day    0.1/wk     0.6/mo     7.4/yr  █
@@ -165,46 +165,46 @@ Lamezia                            14   0.0/day    0.1/wk     0.5/mo     5.8/yr 
 Birmingham                         14   0.0/day    0.1/wk     0.5/mo     5.8/yr  █
 Madriid                            10   0.0/day    0.1/wk     0.3/mo     4.1/yr  █
 Leeds Bradford                      6   0.0/day    0.0/wk     0.2/mo     2.5/yr  █
-Faro                                5   0.0/day    0.0/wk     0.2/mo     2.1/yr  █
 Catania                             5   0.0/day    0.0/wk     0.2/mo     2.1/yr  █
+Faro                                5   0.0/day    0.0/wk     0.2/mo     2.1/yr  █
 Kerkira                             4   0.0/day    0.0/wk     0.1/mo     1.7/yr  █
 Visby                               4   0.0/day    0.0/wk     0.1/mo     1.7/yr  █
 Goteborg                            3   0.0/day    0.0/wk     0.1/mo     1.2/yr  █
-Leon                                2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
-Tel Aviv                            2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
-Istres Le Tube Istres Air Base      2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
 Tromso                              2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
 Trieste                             2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
 Bratislava                          2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
-Cagliari                            2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
 Linz                                2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
-Bern                                1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Brno                                1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Pisa                                1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Farnborough                         1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Fort Worth                          1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Debrecen                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Kosice                              1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Leon                                2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
+Cagliari                            2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
+Istres Le Tube Istres Air Base      2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
+Tel Aviv                            2   0.0/day    0.0/wk     0.1/mo     0.8/yr  █
 Bucharest                           1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Kuusamo                             1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Pamplona                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Tbilisi                             1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Luxembourg                          1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Trondheim                           1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Bahrain                             1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Hambantota                          1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Verona                              1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Katowice                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Liverpool                           1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-RzeszowJasionka                     1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Pardubice                           1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
 Szczecin-Goleniow Solidarnosc       1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Akureyri                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Sofia                               1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-RAF Brize Norton                    1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Kalamata                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
-Malmo                               1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Katowice                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Pardubice                           1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
 La Rioja                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Kuusamo                             1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Tbilisi                             1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Bern                                1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Debrecen                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Pamplona                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Brno                                1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Sofia                               1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Liverpool                           1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Verona                              1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Kalamata                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Pisa                                1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Akureyri                            1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+RAF Brize Norton                    1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Trondheim                           1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Luxembourg                          1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+RzeszowJasionka                     1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Fort Worth                          1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Malmo                               1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Kosice                              1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
 Craiova                             1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
 Kaunas                              1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Farnborough                         1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Bahrain                             1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
+Hambantota                          1   0.0/day    0.0/wk     0.0/mo     0.4/yr  █
 ```
