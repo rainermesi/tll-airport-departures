@@ -4,33 +4,33 @@ Tracking departures from Tallinn Airport. Data and graphs are updated daily.
 
 ## Flights in the terminal
 
-| Hour | 1 Jan | Flights | | 2 Jan | Flights |
+| Hour | 2 Jan | Flights | | 3 Jan | Flights |
 | --- | --- | ---: | --- | --- | ---: |
-| 04:00 | 1 Jan | 3 | | 2 Jan | 3 |
-| 05:00 | 1 Jan | 6 | | 2 Jan | 6 |
-| 06:00 | 1 Jan | 6 | | 2 Jan | 6 |
-| 07:00 | 1 Jan | 8 | | 2 Jan | 8 |
-| 08:00 | 1 Jan | 6 | | 2 Jan | 6 |
-| 09:00 | 1 Jan | 5 | | 2 Jan | 5 |
-| 10:00 | 1 Jan | 4 | | 2 Jan | 4 |
-| 11:00 | 1 Jan | 4 | | 2 Jan | 4 |
-| 12:00 | 1 Jan | 5 | | 2 Jan | 5 |
-| 13:00 | 1 Jan | 8 | | 2 Jan | 8 |
-| 14:00 | 1 Jan | 8 | | 2 Jan | 7 |
-| 15:00 | 1 Jan | 9 | | 2 Jan | 8 |
-| 16:00 | 1 Jan | 9 | | 2 Jan | 7 |
-| 17:00 | 1 Jan | 7 | | 2 Jan | 5 |
-| 18:00 | 1 Jan | 4 | | 2 Jan | 2 |
-| 19:00 | 1 Jan | 4 | | 2 Jan | 2 |
-| 20:00 | 1 Jan | 5 | | 2 Jan | 3 |
-| 21:00 | 1 Jan | 7 | | 2 Jan | 4 |
-| 22:00 | 1 Jan | 4 | | 2 Jan | 2 |
+| 04:00 | 2 Jan | 6 | | 3 Jan | 5 |
+| 05:00 | 2 Jan | 10 | | 3 Jan | 8 |
+| 06:00 | 2 Jan | 10 | | 3 Jan | 8 |
+| 07:00 | 2 Jan | 12 | | 3 Jan | 7 |
+| 08:00 | 2 Jan | 11 | | 3 Jan | 6 |
+| 09:00 | 2 Jan | 11 | | 3 Jan | 7 |
+| 10:00 | 2 Jan | 7 | | 3 Jan | 6 |
+| 11:00 | 2 Jan | 9 | | 3 Jan | 8 |
+| 12:00 | 2 Jan | 10 | | 3 Jan | 9 |
+| 13:00 | 2 Jan | 12 | | 3 Jan | 11 |
+| 14:00 | 2 Jan | 10 | | 3 Jan | 9 |
+| 15:00 | 2 Jan | 10 | | 3 Jan | 10 |
+| 16:00 | 2 Jan | 9 | | 3 Jan | 10 |
+| 17:00 | 2 Jan | 7 | | 3 Jan | 8 |
+| 18:00 | 2 Jan | 3 | | 3 Jan | 3 |
+| 19:00 | 2 Jan | 3 | | 3 Jan | 5 |
+| 20:00 | 2 Jan | 3 | | 3 Jan | 6 |
+| 21:00 | 2 Jan | 4 | | 3 Jan | 6 |
+| 22:00 | 2 Jan | 2 | | 3 Jan | 2 |
 
 Each flight is counted in the two hours before it leaves.
 
 ## When the terminal is busiest
 
-Averages from 1 Aug 2024 through 1 Jan 2027, 806 days. Weekday and month numbers are the average of that day’s busiest hour.
+Averages from 1 Aug 2024 through 2 Jan 2027, 807 days. Weekday and month numbers are the average of that day’s busiest hour.
 
 05:00 is the busiest hour (9.9 flights). 22:00 is the quietest (1.9).
 Friday is the busiest weekday (13.0). Saturday is the quietest (10.2).
@@ -43,7 +43,7 @@ September is the busiest month (12.7). January is the quietest (10.7).
 | 06:00 | 8.9 | | Wednesday | 11.3 | | March | 11.5 |
 | 07:00 | 7.6 | | Thursday | 11.7 | | April | 11.6 |
 | 08:00 | 5.1 | | Friday | 13.0 | | May | 11.9 |
-| 09:00 | 5.5 | | Saturday | 10.2 | | June | 12.1 |
+| 09:00 | 5.6 | | Saturday | 10.2 | | June | 12.1 |
 | 10:00 | 5.9 | | Sunday | 11.4 | | July | 12.1 |
 | 11:00 | 5.3 | |  |  | | August | 12.5 |
 | 12:00 | 7.4 | |  |  | | September | 12.7 |
@@ -70,9 +70,9 @@ xyChart:
 ---
 xychart-beta
     title "Departures by day"
-    x-axis ["19.09", " ", " ", " ", " ", " ", " ", "26.09", " ", " ", " ", " ", " ", " ", "03.10", " ", " ", " ", " ", " ", " ", "10.10", " ", " ", " ", " ", " ", " ", "17.10", " ", " ", " ", " ", " ", " ", "24.10", " ", " ", " ", " ", " ", " ", "01.11", " ", " ", " ", " ", " ", " ", "09.11", " ", " ", " ", " ", " ", " ", "21.11", " ", " ", " ", " ", " ", " ", "29.11", " ", " ", " ", " ", " ", " ", "09.12", " ", " ", " ", " ", " ", " ", "18.12", " ", " ", " ", " ", " ", " ", "26.12", " ", " ", " ", " ", "01.01"]
+    x-axis ["20.09", " ", " ", " ", " ", " ", " ", "27.09", " ", " ", " ", " ", " ", " ", "04.10", " ", " ", " ", " ", " ", " ", "11.10", " ", " ", " ", " ", " ", " ", "18.10", " ", " ", " ", " ", " ", " ", "25.10", " ", " ", " ", " ", " ", " ", "02.11", " ", " ", " ", " ", " ", " ", "11.11", " ", " ", " ", " ", " ", " ", "22.11", " ", " ", " ", " ", " ", " ", "30.11", " ", " ", " ", " ", " ", " ", "10.12", " ", " ", " ", " ", " ", " ", "19.12", " ", " ", " ", " ", " ", " ", "27.12", " ", " ", " ", " ", "02.01"]
     y-axis "# departures" 0 --> 64
-    bar [43, 52, 55, 46, 51, 53, 57, 40, 48, 54, 42, 46, 52, 54, 40, 48, 50, 36, 45, 46, 53, 35, 49, 50, 34, 46, 52, 58, 44, 55, 56, 46, 48, 52, 57, 46, 50, 46, 51, 27, 49, 49, 50, 44, 20, 43, 24, 45, 47, 38, 20, 23, 41, 22, 37, 24, 41, 21, 30, 46, 23, 29, 31, 49, 47, 33, 37, 48, 50, 38, 41, 43, 36, 45, 36, 39, 38, 58, 57, 48, 32, 21, 24, 19, 40, 19, 36, 43, 37, 19]
+    bar [52, 55, 46, 51, 53, 57, 40, 48, 54, 42, 46, 52, 54, 40, 48, 50, 36, 45, 46, 53, 35, 49, 50, 34, 46, 52, 58, 44, 55, 56, 46, 48, 52, 57, 46, 50, 46, 51, 27, 49, 49, 50, 44, 20, 43, 24, 45, 47, 38, 20, 23, 41, 22, 37, 24, 41, 21, 30, 46, 23, 29, 31, 49, 47, 33, 37, 48, 50, 38, 41, 43, 36, 45, 36, 39, 38, 58, 57, 48, 32, 21, 24, 19, 40, 19, 36, 43, 37, 19, 42]
 ```
 
 ## Departures by quarter
@@ -91,8 +91,8 @@ xychart-beta
     title "Departures by quarter"
     x-axis ["2024 Q3", "2024 Q4", "2025 Q1", "2025 Q2", "2025 Q3", "2025 Q4", "2026 Q1", "2026 Q2", "2026 Q3", "2026 Q4", "2027 Q1"]
     y-axis "per day" 0 --> 58
-    bar [51.9, 43.6, 40.5, 49.4, 48.6, 46.7, 44.3, 50.0, 51.4, 40.7, 19.0]
-    line [26.6, 22.5, 21.3, 23.1, 23.1, 22.1, 20.9, 23.4, 24.5, 21.3, 13.0]
+    bar [51.9, 43.6, 40.5, 49.4, 48.6, 46.7, 44.3, 50.0, 51.4, 40.7, 30.5]
+    line [26.6, 22.5, 21.3, 23.1, 23.1, 22.1, 20.9, 23.4, 24.5, 21.3, 17.0]
 ```
 
 ## Unique destinations and departures
@@ -100,48 +100,48 @@ xychart-beta
 Departures to each city since 1 Aug 2024. Airports in the same city are counted together. A multi-stop flight is counted once for each city on the title. The rates are averages over that whole span, and a longer bar means more departures.
 
 ```
-Helsingi                         7207   8.2/day   57.1/wk   248.4/mo  2981.2/yr  ████████████████████████
-Stockholm                        3369   3.8/day   26.7/wk   116.1/mo  1393.6/yr  ███████████
-Riia                             3249   3.7/day   25.8/wk   112.0/mo  1343.9/yr  ███████████
-Varssavi                         2679   3.0/day   21.2/wk    92.3/mo  1108.2/yr  █████████
-Frankfurt                        2030   2.3/day   16.1/wk    70.0/mo   839.7/yr  ███████
-Kopenhaagen                      1778   2.0/day   14.1/wk    61.3/mo   735.5/yr  ██████
-Amsterdam                        1386   1.6/day   11.0/wk    47.8/mo   573.3/yr  █████
-Kardla                           1365   1.5/day   10.8/wk    47.1/mo   564.6/yr  █████
-London                           1342   1.5/day   10.6/wk    46.3/mo   555.1/yr  ████
-Kuressaare                       1339   1.5/day   10.6/wk    46.2/mo   553.9/yr  ████
-Vilnius                          1222   1.4/day    9.7/wk    42.1/mo   505.5/yr  ████
-Istanbul                          999   1.1/day    7.9/wk    34.4/mo   413.2/yr  ███
-Antalya                           828   0.9/day    6.6/wk    28.5/mo   342.5/yr  ███
-Munchen                           673   0.8/day    5.3/wk    23.2/mo   278.4/yr  ██
-Berliin                           658   0.7/day    5.2/wk    22.7/mo   272.2/yr  ██
-Oslo                              632   0.7/day    5.0/wk    21.8/mo   261.4/yr  ██
-Pariis                            600   0.7/day    4.8/wk    20.7/mo   248.2/yr  ██
-Zurich                            506   0.6/day    4.0/wk    17.4/mo   209.3/yr  ██
-Brussel                           480   0.5/day    3.8/wk    16.5/mo   198.6/yr  ██
-Milano                            399   0.5/day    3.2/wk    13.8/mo   165.0/yr  █
-Barcelona                         398   0.5/day    3.2/wk    13.7/mo   164.6/yr  █
-Sharm El Sheikh                   302   0.3/day    2.4/wk    10.4/mo   124.9/yr  █
-Malaga                            292   0.3/day    2.3/wk    10.1/mo   120.8/yr  █
-Heraklion                         246   0.3/day    2.0/wk     8.5/mo   101.8/yr  █
-Krakow                            245   0.3/day    1.9/wk     8.4/mo   101.3/yr  █
-Dublin                            242   0.3/day    1.9/wk     8.3/mo   100.1/yr  █
-Budapest                          208   0.2/day    1.6/wk     7.2/mo    86.0/yr  █
-Hurghada                          201   0.2/day    1.6/wk     6.9/mo    83.1/yr  █
-Viin                              200   0.2/day    1.6/wk     6.9/mo    82.7/yr  █
-Rooma                             184   0.2/day    1.5/wk     6.3/mo    76.1/yr  █
-Praha                             155   0.2/day    1.2/wk     5.3/mo    64.1/yr  █
-Nice                              154   0.2/day    1.2/wk     5.3/mo    63.7/yr  █
-Tenerife                          144   0.2/day    1.1/wk     5.0/mo    59.6/yr  █
-Gdansk                            139   0.2/day    1.1/wk     4.8/mo    57.5/yr  █
+Helsingi                         7217   8.2/day   57.1/wk   248.5/mo  2981.9/yr  ████████████████████████
+Stockholm                        3371   3.8/day   26.7/wk   116.1/mo  1392.8/yr  ███████████
+Riia                             3252   3.7/day   25.8/wk   112.0/mo  1343.7/yr  ███████████
+Varssavi                         2684   3.0/day   21.3/wk    92.4/mo  1109.0/yr  █████████
+Frankfurt                        2032   2.3/day   16.1/wk    70.0/mo   839.6/yr  ███████
+Kopenhaagen                      1781   2.0/day   14.1/wk    61.3/mo   735.9/yr  ██████
+Amsterdam                        1388   1.6/day   11.0/wk    47.8/mo   573.5/yr  █████
+Kardla                           1366   1.5/day   10.8/wk    47.0/mo   564.4/yr  █████
+London                           1343   1.5/day   10.6/wk    46.2/mo   554.9/yr  ████
+Kuressaare                       1340   1.5/day   10.6/wk    46.1/mo   553.7/yr  ████
+Vilnius                          1222   1.4/day    9.7/wk    42.1/mo   504.9/yr  ████
+Istanbul                         1000   1.1/day    7.9/wk    34.4/mo   413.2/yr  ███
+Antalya                           830   0.9/day    6.6/wk    28.6/mo   342.9/yr  ███
+Munchen                           674   0.8/day    5.3/wk    23.2/mo   278.5/yr  ██
+Berliin                           658   0.7/day    5.2/wk    22.7/mo   271.9/yr  ██
+Oslo                              632   0.7/day    5.0/wk    21.8/mo   261.1/yr  ██
+Pariis                            600   0.7/day    4.8/wk    20.7/mo   247.9/yr  ██
+Zurich                            507   0.6/day    4.0/wk    17.5/mo   209.5/yr  ██
+Brussel                           480   0.5/day    3.8/wk    16.5/mo   198.3/yr  ██
+Milano                            400   0.5/day    3.2/wk    13.8/mo   165.3/yr  █
+Barcelona                         398   0.5/day    3.2/wk    13.7/mo   164.4/yr  █
+Sharm El Sheikh                   302   0.3/day    2.4/wk    10.4/mo   124.8/yr  █
+Malaga                            293   0.3/day    2.3/wk    10.1/mo   121.1/yr  █
+Heraklion                         246   0.3/day    1.9/wk     8.5/mo   101.6/yr  █
+Krakow                            246   0.3/day    1.9/wk     8.5/mo   101.6/yr  █
+Dublin                            243   0.3/day    1.9/wk     8.4/mo   100.4/yr  █
+Budapest                          209   0.2/day    1.7/wk     7.2/mo    86.4/yr  █
+Hurghada                          201   0.2/day    1.6/wk     6.9/mo    83.0/yr  █
+Viin                              200   0.2/day    1.6/wk     6.9/mo    82.6/yr  █
+Rooma                             184   0.2/day    1.5/wk     6.3/mo    76.0/yr  █
+Praha                             155   0.2/day    1.2/wk     5.3/mo    64.0/yr  █
+Nice                              154   0.2/day    1.2/wk     5.3/mo    63.6/yr  █
+Tenerife                          144   0.2/day    1.1/wk     5.0/mo    59.5/yr  █
+Gdansk                            139   0.2/day    1.1/wk     4.8/mo    57.4/yr  █
 Tirana                            119   0.1/day    0.9/wk     4.1/mo    49.2/yr  █
 Rhodos                            119   0.1/day    0.9/wk     4.1/mo    49.2/yr  █
-Tivat                             115   0.1/day    0.9/wk     4.0/mo    47.6/yr  █
-Billund                           114   0.1/day    0.9/wk     3.9/mo    47.2/yr  █
-Veneetsia                         107   0.1/day    0.8/wk     3.7/mo    44.3/yr  █
+Tivat                             115   0.1/day    0.9/wk     4.0/mo    47.5/yr  █
+Billund                           114   0.1/day    0.9/wk     3.9/mo    47.1/yr  █
+Veneetsia                         107   0.1/day    0.8/wk     3.7/mo    44.2/yr  █
 Burgas                            104   0.1/day    0.8/wk     3.6/mo    43.0/yr  █
 Split                              98   0.1/day    0.8/wk     3.4/mo    40.5/yr  █
-Malta                              78   0.1/day    0.6/wk     2.7/mo    32.3/yr  █
+Malta                              78   0.1/day    0.6/wk     2.7/mo    32.2/yr  █
 Veneetsia-Treviso                  67   0.1/day    0.5/wk     2.3/mo    27.7/yr  █
 Paphos                             66   0.1/day    0.5/wk     2.3/mo    27.3/yr  █
 Palma De Mallorca                  65   0.1/day    0.5/wk     2.2/mo    26.9/yr  █
@@ -151,8 +151,8 @@ Hamburg                            47   0.1/day    0.4/wk     1.6/mo    19.4/yr 
 Funchal                            39   0.0/day    0.3/wk     1.3/mo    16.1/yr  █
 Tampere                            38   0.0/day    0.3/wk     1.3/mo    15.7/yr  █
 Enfidha                            35   0.0/day    0.3/wk     1.2/mo    14.5/yr  █
-Salzburg                           28   0.0/day    0.2/wk     1.0/mo    11.6/yr  █
-Genf                               28   0.0/day    0.2/wk     1.0/mo    11.6/yr  █
+Salzburg                           29   0.0/day    0.2/wk     1.0/mo    12.0/yr  █
+Genf                               29   0.0/day    0.2/wk     1.0/mo    12.0/yr  █
 Dubrovnik                          21   0.0/day    0.2/wk     0.7/mo     8.7/yr  █
 Kittila                            21   0.0/day    0.2/wk     0.7/mo     8.7/yr  █
 Manchester                         20   0.0/day    0.2/wk     0.7/mo     8.3/yr  █
